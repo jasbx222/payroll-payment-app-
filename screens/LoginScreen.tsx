@@ -9,26 +9,10 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
-import { useLoginMutation } from "./auth/services";
 
 export default function LoginScreen({ navigation }: any) {
   const [phone, setPhone] = useState("");
   const [password, setPassword] = useState("");
-
-  const mutation = useLoginMutation("auth/login");
-
-  const handleSubmit = () => {
-    console.log("pressed"); // 👈 مهم
-    console.log("status:", mutation.status);
-    console.log("error:", mutation.error);
-    const user = {
-      email: phone,
-      password: password,
-      fcm_token: "ssas",
-    };
-
-    mutation.mutate(user);
-  };
 
   return (
     <SafeAreaView style={styles.container}>
@@ -58,7 +42,10 @@ export default function LoginScreen({ navigation }: any) {
           secureTextEntry
         />
 
-        <TouchableOpacity style={styles.button} onPress={handleSubmit}>
+        <TouchableOpacity
+          style={styles.button}
+          onPress={() => navigation.navigate("MainTabs")}
+        >
           <Text style={styles.buttonText}>Login</Text>
         </TouchableOpacity>
 

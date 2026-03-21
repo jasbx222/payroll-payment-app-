@@ -1,5 +1,6 @@
+import AddNewTool from "@/forms/tools/AddNewTool";
 import { PlusCircle, Wrench } from "lucide-react-native";
-import React from "react";
+import React, { useState } from "react";
 import {
   SafeAreaView,
   StatusBar,
@@ -10,6 +11,8 @@ import {
 } from "react-native";
 
 export default function HomeScreen({ navigation }: any) {
+  const [visible, setVisible] = useState(false);
+
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar barStyle="dark-content" />
@@ -44,7 +47,7 @@ export default function HomeScreen({ navigation }: any) {
 
           <TouchableOpacity
             style={styles.secondaryCard}
-            onPress={() => navigation.navigate("AddTool")}
+            onPress={() => setVisible(true)}
           >
             <View style={styles.secondaryIcon}>
               <PlusCircle size={26} color="#4A6CF7" />
@@ -56,6 +59,7 @@ export default function HomeScreen({ navigation }: any) {
           </TouchableOpacity>
         </View>
       </View>
+      <AddNewTool visible={visible} setVisible={setVisible} />
     </SafeAreaView>
   );
 }
