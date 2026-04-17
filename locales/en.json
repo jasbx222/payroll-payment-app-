@@ -1,0 +1,242 @@
+{
+  "common": {
+    "user": "User",
+    "admin": "Admin",
+    "company": "Company",
+    "employee": "Employee"
+  },
+  "forms": {
+    "full_name": "Full Name",
+    "role": "Job Role",
+    "salary": "Salary",
+    "payout_day": "Payout Day",
+    "card_number": "Account/Card Number",
+    "placeholder_name": "Ex: John Doe",
+    "placeholder_role": "Ex: Software Engineer",
+    "placeholder_salary": "0.00",
+    "placeholder_day": "1-31",
+    "placeholder_card": "XXXX XXXX XXXX XXXX",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "splash": {
+    "title": "PayFlow",
+    "subtitle": "Payroll Automation Platform"
+  },
+  "onboarding": {
+    "title1": "Bank-Grade Modernism",
+    "desc1": "The architectural vault for your payroll.",
+    "next": "Next",
+    "skip": "Skip",
+    "start": "Get Started"
+  },
+  "auth": {
+    "login": "Secure Login",
+    "securityCode": "Security Code",
+    "loginSubtitle": "Enter registered work mobile to access the company wallet.",
+    "otpSubtitle": "Verification code sent to",
+    "mobileNumber": "Mobile Number",
+    "mobilePlaceholder": "e.g. 07XXXXXXXX",
+    "otp": "Verification Code (OTP)",
+    "otpPlaceholder": "••••",
+    "continue": "Continue",
+    "enterWallet": "Access Wallet",
+    "changePhone": "Change phone number",
+    "fingerprint": "Login with Fingerprint",
+    "terms": "By continuing, you agree to the Terms of Service and Privacy Policy of PayFlow."
+  },
+  "register": {
+    "step_0": "Facility Data",
+    "step_0_sub": "Enter your personal information and company name.",
+    "directorName": "Full Name of Director",
+    "companyName": "Company Name",
+    "step_1": "Link Bank Account",
+    "step_1_sub": "The card from which employee salaries will be deducted.",
+    "cardNumber": "Card Number (16 digits)",
+    "expiry": "Expiry Date",
+    "cvv": "CVV Code",
+    "step_2": "Review Data",
+    "step_2_sub": "Ensure information is correct before activating.",
+    "accountManager": "Account Manager",
+    "linkedCard": "Linked Card",
+    "linked": "Linked",
+    "step_3": "Security Activation",
+    "step_3_sub": "Use fingerprint to quickly confirm salary payments.",
+    "activateLater": "Activate later from settings",
+    "continue": "Continue",
+    "finish": "Finish Registration"
+  },
+  "tabs": {
+    "dashboard": "Dashboard",
+    "employees": "Employees",
+    "transactions": "Operations",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "greeting_name": "{{name}} 👋",
+    "greeting_role": "{{role}} - {{company}}",
+    "breadcrumb": {
+      "draft": "Draft",
+      "audit": "Audit",
+      "fund": "Funding",
+      "pay": "Payout"
+    },
+    "alert_title": "Failed Payout Alert",
+    "alert_desc": "Unable to transfer salary for ({{employee}}). Please check balance.",
+    "alert_btn": "Resolve",
+    "stats": {
+      "total_employees": "Total Employees",
+      "monthly_salaries": "Monthly Salaries",
+      "todays_payments": "Today's Payments",
+      "failed_operations": "Failed Operations"
+    },
+    "quick_access": "Quick Access",
+    "quick": {
+      "new_employee": "New Employee",
+      "early_payment": "Early Pay",
+      "transfers": "Transfers"
+    },
+    "weekly_payroll": "Weekly Payroll Avg",
+    "details": "Details",
+    "days": [
+      "S",
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S"
+    ]
+  },
+  "employees": {
+    "title": "Team",
+    "subtitle": "Manage employees & payroll",
+    "search": "Search employee...",
+    "filters": {
+      "all": "All",
+      "active": "Active",
+      "on_leave": "Leave",
+      "retired": "Retired",
+      "paused": "Paused"
+    },
+    "salary": "Salary",
+    "currency": "IQD",
+    "monthly": "Monthly salary",
+    "no_employees": "No active employees found"
+  },
+  "transactions": {
+    "title": "Transactions",
+    "salary_payment": "Salary Payment",
+    "search": "Search transactions...",
+    "employee": "employee",
+    "filters": {
+      "all": "All",
+      "success": "Success",
+      "failed": "Failed",
+      "pending": "Pending",
+      "paused": "Paused"
+    },
+    "currency": "IQD"
+  },
+  "settings": {
+    "title": "Account",
+    "accountId": "Account ID: #{{id}}",
+    "edit": "Edit Profile",
+    "operations_title": "Operations",
+    "linked_cards": "Linked Cards & Accounts",
+    "reports": "Financial Reports",
+    "security_title": "Security",
+    "notifications": "Notifications",
+    "face_id": "Face ID Protection",
+    "support": "Support Center",
+    "logout": "Logout"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "mark_all": "Mark all as read",
+    "empty": "No active notifications at the moment.",
+    "read": "Read",
+    "types": {
+      "success": "Success",
+      "warning": "Warning",
+      "info": "Info"
+    }
+  },
+  "early_payment": {
+    "title": "Early Payment",
+    "subtitle": "Payout before scheduled date.",
+    "confirm_title": "Confirm Immediate Payout",
+    "confirm_desc": "The amount will be transferred to {{name}} immediately.",
+    "net_amount": "Net Amount",
+    "available": "Available",
+    "confirm_btn": "Confirm & Payout"
+  },
+  "stop_salary": {
+    "title": "Stop Salary",
+    "subtitle": "Select employee to pause automated salary.",
+    "confirm_title": "Confirm Stop Salary",
+    "confirm_desc": "Salary transfer for {{name}} will be blocked in next cycle.",
+    "back": "Back",
+    "confirm_btn": "Confirm Stop"
+  },
+  "add_employee": {
+    "financial_scheduling": "Financial Scheduling",
+    "save_btn": "Save & Activate Employee"
+  },
+  "reports": {
+    "title": "Expense Analysis",
+    "total_paid": "Total Salaries Paid",
+    "trend": "+{{value}}% from last month",
+    "success_ops": "Successful today",
+    "failed_ops": "Failed operations",
+    "liquidity": "Liquidity Distribution (Last 5 Months)",
+    "info": "Report data is live and based on all recorded transactions.",
+    "periods": {
+      "month": "This Month",
+      "quarter": "Quarter",
+      "year": "Fiscal Year"
+    }
+  },
+  "drawer": {
+    "title": "Menu",
+    "switch_language": "العربية",
+    "logout": "Logout",
+    "close": "Close"
+  },
+  "details": {
+    "title": "Employee Details",
+    "default_role": "Employee",
+    "status_active": "Active",
+    "status_paused": "Paused",
+    "salary_label": "Outstanding Salary",
+    "currency": "IQD",
+    "month": "Month",
+    "next_payout": "Next Payout Date",
+    "of_month": "of month",
+    "last_op": "Last Operation",
+    "success": "Success",
+    "none": "None",
+    "assets_management": "Asset Management",
+    "direct_payout": "Direct Payout",
+    "payout_sub": "Settle salary ahead of schedule",
+    "pause_payout": "Pause Payout",
+    "resume_payout": "Resume Payout",
+    "pause_sub": "Freeze monthly scheduling",
+    "delete_employee": "Delete Employee Data",
+    "success_pay": "Salary transferred successfully",
+    "success_pause": "Salary paused successfully",
+    "success_resume": "Salary resumed successfully",
+    "success_delete": "Employee deleted successfully",
+    "pay_modal_title": "Transfer Salary",
+    "pay_modal_desc": "Payment will be processed and deposited into the employee's wallet immediately. Do you want to continue?",
+    "confirm_process": "Confirm Process",
+    "pause_modal_title": "Confirm Pause",
+    "pause_modal_desc": "Automated payouts for this employee will be blocked until further notice.",
+    "delete_modal_title": "Delete Employee",
+    "delete_modal_desc": "All historical data and scheduling will be cleared. This action is final.",
+    "final_delete": "Final Delete"
+  }
+}

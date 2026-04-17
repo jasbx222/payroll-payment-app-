@@ -1,0 +1,242 @@
+{
+  "common": {
+    "user": "مستخدم",
+    "admin": "مشرف",
+    "company": "شركة",
+    "employee": "موظف"
+  },
+  "forms": {
+    "full_name": "الاسم الرباعي",
+    "role": "المسمى الوظيفي",
+    "salary": "الراتب",
+    "payout_day": "يوم الصرف",
+    "card_number": "رقم الحساب أو البطاقة",
+    "placeholder_name": "مثال: أحمد محمد علي",
+    "placeholder_role": "مثال: مهندس برمجيات",
+    "placeholder_salary": "0.00",
+    "placeholder_day": "1-31",
+    "placeholder_card": "XXXX XXXX XXXX XXXX",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد"
+  },
+  "splash": {
+    "title": "PayFlow",
+    "subtitle": "منصة أتمتة الرواتب"
+  },
+  "onboarding": {
+    "title1": "حداثة بمستويات بنكية",
+    "desc1": "القبو المعماري لإدارة رواتبك.",
+    "next": "التالي",
+    "skip": "تخطي",
+    "start": "أبدأ الآن"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "securityCode": "رمز الأمان",
+    "loginSubtitle": "أدخل رقم جوال العمل المسجل للوصول إلى محفظة الشركة.",
+    "otpSubtitle": "تم إرسال رمز التحقق إلى الرقم",
+    "mobileNumber": "رقم الجوال",
+    "mobilePlaceholder": "مثال: 07XXXXXXXX",
+    "otp": "رمز التحقق (OTP)",
+    "otpPlaceholder": "••••",
+    "continue": "متابعة",
+    "enterWallet": "دخول للمحفظة",
+    "changePhone": "تغيير رقم الهاتف",
+    "fingerprint": "الدخول بالبصمة",
+    "terms": "بالمتابعة، أنت توافق على شروط الخدمة وسياسة الخصوصية لـ بيفلو."
+  },
+  "register": {
+    "step_0": "بيانات المنشأة",
+    "step_0_sub": "أدخل معلوماتك الشخصية واسم الشركة للبدء.",
+    "directorName": "الاسم الكامل للمدير",
+    "companyName": "اسم المنشأة / الشركة",
+    "step_1": "ربط الحساب البنكي",
+    "step_1_sub": "البطاقة التي سيتم خصم رواتب الموظفين منها.",
+    "cardNumber": "رقم البطاقة (16 رقم)",
+    "expiry": "تاريخ الانتهاء",
+    "cvv": "الرمز (CVV)",
+    "step_2": "مراجعة البيانات",
+    "step_2_sub": "تأكد من صحة المعلومات قبل تفعيل الحساب.",
+    "accountManager": "مدير الحساب",
+    "linkedCard": "البطاقة المربوطة",
+    "linked": "تم الربط",
+    "step_3": "تفعيل الأمان",
+    "step_3_sub": "استخدم البصمة لتأكيد عمليات صرف الرواتب بسرعة.",
+    "activateLater": "تفعيل لاحقاً من الإعدادات",
+    "continue": "المتابعة",
+    "finish": "إنهاء التسجيل"
+  },
+  "tabs": {
+    "dashboard": "الرئيسية",
+    "employees": "الموظفون",
+    "transactions": "العمليات",
+    "settings": "الإعدادات"
+  },
+  "dashboard": {
+    "greeting_name": "{{name}} 👋",
+    "greeting_role": "{{role}} - {{company}}",
+    "breadcrumb": {
+      "draft": "مسودة",
+      "audit": "تدقيق",
+      "fund": "تمويل",
+      "pay": "صرف"
+    },
+    "alert_title": "تنبيه سداد فاشل",
+    "alert_desc": "تعذر تحويل راتب ({{employee}}). يرجى مراجعة الرصيد في البطاقة المربوطة.",
+    "alert_btn": "حل المشكلة",
+    "stats": {
+      "total_employees": "إجمالي الموظفين",
+      "monthly_salaries": "رواتب الشهر",
+      "todays_payments": "دفعات اليوم",
+      "failed_operations": "عمليات فاشلة"
+    },
+    "quick_access": "الوصول السريع",
+    "quick": {
+      "new_employee": "موظف جديد",
+      "early_payment": "سداد مبكر",
+      "transfers": "التحويلات"
+    },
+    "weekly_payroll": "معدل الصرف الأسبوعي",
+    "details": "التفاصيل",
+    "days": [
+      "ح",
+      "ن",
+      "ث",
+      "ر",
+      "خ",
+      "ج",
+      "س"
+    ]
+  },
+  "employees": {
+    "title": "فريق العمل",
+    "subtitle": "أدر موظفيك والرواتب بسهولة",
+    "search": "بحث عن موظف...",
+    "filters": {
+      "all": "الكل",
+      "active": "نشط",
+      "on_leave": "في إجازة",
+      "retired": "متقاعد",
+      "paused": "المتوقفة"
+    },
+    "salary": "الراتب",
+    "currency": "د.ع",
+    "employee": "موظف",
+    "monthly": "راتب شهري",
+    "no_employees": "لا يوجد موظفين نشطين بهذا الاسم"
+  },
+  "transactions": {
+    "title": "سجل العمليات",
+    "salary_payment": "صرف الراتب",
+    "search": "البحث في سجل العمليات...",
+    "filters": {
+      "all": "الكل",
+      "success": "الناجحة",
+      "failed": "الفاشلة",
+      "pending": "المعلقة",
+      "paused": "المتوقفة"
+    },
+    "currency": "د.ع"
+  },
+  "settings": {
+    "title": "بيانات الحساب",
+    "accountId": "معرف الحساب: #{{id}}",
+    "edit": "تعديل الملف",
+    "operations_title": "إدارة العمليات",
+    "linked_cards": "الحسابات والبطاقات المربوطة",
+    "reports": "التقارير والكشوفات المالية",
+    "security_title": "الأمن والتنبيهات",
+    "notifications": "إعدادات الإشعارات",
+    "face_id": "حماية الدخول (Face ID)",
+    "support": "مركز الدعم والمساعدة",
+    "logout": "تسجيل الخروج"
+  },
+  "notifications": {
+    "title": "مركز التنبيهات",
+    "mark_all": "تحديد الكل كمقروء",
+    "empty": "لا توجد تنبيهات نشطة في الوقت الحالي.",
+    "read": "مقروء",
+    "types": {
+      "success": "نجاح",
+      "warning": "تحذير",
+      "info": "معلومات"
+    }
+  },
+  "early_payment": {
+    "title": "صرف مبكر",
+    "subtitle": "صرف المستحقات قبل موعد الجدولة.",
+    "confirm_title": "تأكيد الصرف الفوري",
+    "confirm_desc": "سيتم تحويل المبلغ لـ {{name}} فوراً وخصمه من رصيد الشركة.",
+    "net_amount": "المبلغ الصافي",
+    "available": "متوفر",
+    "confirm_btn": "تأكيد وصرف الراتب"
+  },
+  "stop_salary": {
+    "title": "إيقاف راتب",
+    "subtitle": "اختر موظفاً لإيقاف صرف الراتب التلقائي.",
+    "confirm_title": "تأكيد إيقاف الراتب",
+    "confirm_desc": "سيتم حظر تحويل الراتب لـ {{name}} في الدورة القادمة. هل تود المتابعة؟",
+    "back": "تراجع",
+    "confirm_btn": "تأكيد الإيقاف"
+  },
+  "add_employee": {
+    "financial_scheduling": "الجدولة المالية",
+    "save_btn": "حفظ وتفعيل الموظف"
+  },
+  "reports": {
+    "title": "تحليل النفقات",
+    "total_paid": "إجمالي الرواتب المصروفة",
+    "trend": "+{{value}}% عن الشهر السابق",
+    "success_ops": "عملية ناجحة اليوم",
+    "failed_ops": "عمليات فاشلة",
+    "liquidity": "توزيع السيولة (آخر 5 أشهر)",
+    "info": "بيانات التقرير محدثة حتى اللحظة وتعتمد على جميع الحركات المالية المسجلة.",
+    "periods": {
+      "month": "هذا الشهر",
+      "quarter": "الربع الحالي",
+      "year": "العام المالي"
+    }
+  },
+  "drawer": {
+    "title": "قائمة التطبيق",
+    "switch_language": "English",
+    "logout": "تسجيل الخروج",
+    "close": "إغلاق"
+  },
+  "details": {
+    "title": "بيانات الموظف",
+    "default_role": "موظف",
+    "status_active": "نشط",
+    "status_paused": "متوقف مؤقتاً",
+    "salary_label": "الراتب المستحق",
+    "currency": "د.ع",
+    "month": "شهر",
+    "next_payout": "موعد الصرف القادم",
+    "of_month": "من كل شهر",
+    "last_op": "آخر عملية",
+    "success": "ناجحة",
+    "none": "لا يوجد",
+    "assets_management": "إدارة الأصول",
+    "direct_payout": "صرف فوري",
+    "payout_sub": "تسوية الراتب قبل الموعد",
+    "pause_payout": "إيقاف مؤقت",
+    "resume_payout": "استئناف الصرف",
+    "pause_sub": "تجميد الجدولة الشهرية",
+    "delete_employee": "حذف بيانات الموظف",
+    "success_pay": "تم تحويل الراتب بنجاح",
+    "success_pause": "تم إيقاف الراتب مؤقتاً",
+    "success_resume": "تم استئناف الراتب بنجاح",
+    "success_delete": "تم حذف الموظف بنجاح",
+    "pay_modal_title": "تحويل الراتب",
+    "pay_modal_desc": "سيتم معالجة الدفع وإيداعه في محفظة الموظف فوراً. هل تود الاستمرار؟",
+    "confirm_process": "تأكيد العملية",
+    "pause_modal_title": "تأكيد الإيقاف",
+    "pause_modal_desc": "سيتم حظر عمليات الصرف الآلي لهذا الموظف حتى إشعار آخر.",
+    "delete_modal_title": "حذف الموظف",
+    "delete_modal_desc": "سيتم مسح كافة البيانات التاريخية والجدولة. هذا الإجراء نهائي.",
+    "final_delete": "حذف نهائي"
+  }
+}
